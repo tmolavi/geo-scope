@@ -185,3 +185,11 @@ geo-scope parser evaluate --golden-set benchmark/golden_sets/v1
 ## Müəllif və Lisenziya
 
 Müəllif: **[Taqi Molavi](https://molavi.pro)** — [MIT License](LICENSE) altında lisenziyalaşdırılmışdır.
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Memarlıq və Ekosistem İnteqrasiyası
+
+- **Ecosystem Layer**: `Layer 4: GEO Intelligence`
+- **Role**: Süni intellekt görünürlüyü və MAVI ölçmə mühərriki (`MAVIEngine`), çox-provayderli bençmark və Golden Parser qiymətləndirməsi; `mcp-geo-server` (`[geo]`) vasitəsilə təqdim olunur.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->
