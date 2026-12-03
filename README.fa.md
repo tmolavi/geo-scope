@@ -212,3 +212,11 @@ geo-scope measure --entities examples/public_demo/brands.json \
 از `demo` یا `replay` استفاده کنید. [ساخت توکن](https://huggingface.co/settings/tokens) ·
 [قیمت‌گذاری](https://huggingface.co/docs/inference-providers/pricing) ·
 [Molavi.pro](https://molavi.pro)
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## معماری و یکپارچه‌سازی در اکوسیستم
+
+- **Ecosystem Layer**: `Layer 4: GEO Intelligence`
+- **Role**: موتور مرجع سنجش دیده‌پذیری هوش مصنوعی و MAVI (`MAVIEngine`)، اجرای بنچمارک چندپلتفرمی و ارزیابی Golden Parser؛ قابل‌ارائه از طریق `mcp-geo-server` (افزونه `[geo]`).
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->

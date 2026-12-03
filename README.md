@@ -475,3 +475,11 @@ Part of the **[Molavi GEO Pyramid](https://molavi.pro/research/geo-pyramid)** re
 ## License
 
 This project is licensed under the [MIT License](LICENSE) — Copyright (c) 2026 [تقی مولوی (Taqi Molavi)](https://molavi.pro/).
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Architecture & Ecosystem Integration
+
+- **Ecosystem Layer**: `Layer 4: GEO Intelligence`
+- **Role**: Canonical AI Visibility & MAVI measurement engine (`MAVIEngine`), multi-provider benchmark runner, and Golden Parser evaluation; exposed via `mcp-geo-server` (`[geo]` extra).
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->
