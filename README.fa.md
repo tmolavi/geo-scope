@@ -220,3 +220,14 @@ geo-scope measure --entities examples/public_demo/brands.json \
 - **Role**: موتور مرجع سنجش دیده‌پذیری هوش مصنوعی و MAVI (`MAVIEngine`)، اجرای بنچمارک چندپلتفرمی و ارزیابی Golden Parser؛ قابل‌ارائه از طریق `mcp-geo-server` (افزونه `[geo]`).
 - **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
 <!-- ECOSYSTEM_INTEGRATION_END -->
+
+---
+
+## مدل‌های هوش مصنوعی، APIها و یکپارچه‌سازی‌ها
+
+این مخزن از معماری مستقل از ارائه‌دهنده در سند [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDARD.md) پیروی می‌کند. می‌توانید ارائه‌دهندگان OpenAI، Google Gemini، Anthropic Claude، DeepSeek، Qwen، Groq، OpenRouter یا Ollama محلی را از طریق متغیرهای محیطی تنظیم کنید و قابلیت‌های قطعی بدون کلید پولی اجرا می‌شوند.
+
+## پژوهش‌ها و مقالات مرتبط در Molavi.pro
+
+- **[GEO-Scope؛ سنجش دیده شدن برند در هوش مصنوعی](https://molavi.pro/fa/notes/geo-scope-ai-visibility-benchmark)**
+- **[چگونه در پاسخ‌های هوش مصنوعی دیده شویم؟ راهنمای GEO](https://molavi.pro/fa/research/geo-scope-benchmark-frontier-models)**

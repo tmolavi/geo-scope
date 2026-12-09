@@ -483,3 +483,14 @@ This project is licensed under the [MIT License](LICENSE) — Copyright (c) 2026
 - **Role**: Canonical AI Visibility & MAVI measurement engine (`MAVIEngine`), multi-provider benchmark runner, and Golden Parser evaluation; exposed via `mcp-geo-server` (`[geo]` extra).
 - **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
 <!-- ECOSYSTEM_INTEGRATION_END -->
+
+---
+
+## AI Models, APIs & Integrations
+
+This repository follows the provider-agnostic architecture defined in [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDARD.md). You can configure OpenAI, Google Gemini, Anthropic Claude, DeepSeek, Qwen, Groq, Cerebras, Mistral, OpenRouter, or local Ollama via environment variables without modifying core logic, and deterministic features run with zero paid API keys.
+
+## Related Research & Articles
+
+- **[GEO-Scope: Measuring Brand Visibility in AI Answers](https://molavi.pro/notes/geo-scope-ai-visibility-benchmark)**
+- **[How to Get Your Brand Seen in AI Answers](https://molavi.pro/research/geo-scope-benchmark-frontier-models)**

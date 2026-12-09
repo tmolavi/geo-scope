@@ -193,3 +193,14 @@ geo-scope parser evaluate --golden-set benchmark/golden_sets/v1
 - **Role**: محرك قياس الظهور في الذكاء الاصطناعي وMAVI (`MAVIEngine`) وتشغيل معايير المقارنة وتقييم Golden Parser؛ متاح عبر `mcp-geo-server` (إضافة `[geo]`).
 - **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
 <!-- ECOSYSTEM_INTEGRATION_END -->
+
+---
+
+## نماذج الذكاء الاصطناعي وواجهات API والتكاملات
+
+يتبع هذا المستودع البنية المستقلة عن المزود المحددة في [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDARD.md). يمكنك تهيئة OpenAI أو Google Gemini أو Anthropic Claude أو DeepSeek أو Qwen أو Groq أو OpenRouter أو Ollama المحلي عبر متغيرات البيئة، بينما تعمل المزايا الحتمية دون أي مفاتيح مدفوعة.
+
+## أبحاث ومقالات ذات صلة على Molavi.pro
+
+- **[GEO-Scope: قياس ظهور العلامة في إجابات الذكاء الاصطناعي](https://molavi.pro/ar/notes/geo-scope-ai-visibility-benchmark)**
+- **[كيف تظهر علامتك في إجابات الذكاء الاصطناعي؟ دليل GEO](https://molavi.pro/ar/research/geo-scope-benchmark-frontier-models)**

@@ -193,3 +193,14 @@ Müəllif: **[Taqi Molavi](https://molavi.pro)** — [MIT License](LICENSE) alt�
 - **Role**: Süni intellekt görünürlüyü və MAVI ölçmə mühərriki (`MAVIEngine`), çox-provayderli bençmark və Golden Parser qiymətləndirməsi; `mcp-geo-server` (`[geo]`) vasitəsilə təqdim olunur.
 - **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
 <!-- ECOSYSTEM_INTEGRATION_END -->
+
+---
+
+## Süni İntellekt Modelləri, API-lər və İnteqrasiyalar
+
+Bu repozitoriya [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDARD.md) sənədindəki provayderdən asılı olmayan standartı izləyir. OpenAI, Google Gemini, Anthropic Claude, DeepSeek, Qwen, Groq, OpenRouter və ya lokal Ollama mühit dəyişənləri ilə tənzimlənə bilər; deterministik funksiyalar ödənişli API açarı olmadan işləyir.
+
+## Əlaqəli Tədqiqatlar və Məqalələr (Molavi.pro)
+
+- **[GEO-Scope: süni intellekt cavablarında brend görünməsi](https://molavi.pro/az/notes/geo-scope-ai-visibility-benchmark)**
+- **[Süni intellekt cavablarında necə görünmək olar? GEO](https://molavi.pro/az/research/geo-scope-benchmark-frontier-models)**
