@@ -204,3 +204,9 @@ Bu depo [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDA
 
 - **[GEO-Scope: Yapay Zeka Yanıtlarında Marka Görünürlüğü](https://molavi.pro/tr/notes/geo-scope-ai-visibility-benchmark)**
 - **[Yapay Zekâ Yanıtlarında Nasıl Görünür Olunur? GEO Rehberi](https://molavi.pro/tr/research/geo-scope-benchmark-frontier-models)**
+
+---
+
+## Güncelleme Notları (24 Aralık 2026)
+
+- **AI Bot Tarama-Atıf Döngüsü (`geo_scope.ai_bot_loop`):** IndexNow gönderimlerini, AI arama botu taramalarını (`OAI-SearchBot`, `PerplexityBot`, `Claude-SearchBot`) ve gözlemlenen AI atıflarını bağlayan `correlate_crawl_and_citations()` eklendi.

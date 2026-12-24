@@ -504,3 +504,9 @@ This repository has been deployed in production on **[IVNA (Negahe Iranian News)
 - **English Case Study:** [IVNA News Case Study — Top-10 Media & AI Answer Reference](https://molavi.pro/en/notes/ivna-news-geo-ai-newsroom-case-study)
 - **Persian Case Study (فارسی):** [مطالعه موردی ایونا (IVNA) — نگاه ایرانیان نیوز](https://molavi.pro/fa/notes/ivna-news-geo-ai-newsroom-case-study)
 - **Technical Evidence & Crawl Diagnostics:** [Molavi Pro Technical Proof](https://molavi.pro/en/proof#cases)
+
+---
+
+## Update Log (2026-12-24)
+
+- **AI Bot Crawl-to-Citation Funnel (`geo_scope.ai_bot_loop`):** Added `correlate_crawl_and_citations()` to link IndexNow pushes, AI search bot crawl logs (`OAI-SearchBot`, `PerplexityBot`, `Claude-SearchBot`), and observed AI answer citations.

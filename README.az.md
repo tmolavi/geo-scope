@@ -204,3 +204,9 @@ Bu repozitoriya [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-AP
 
 - **[GEO-Scope: süni intellekt cavablarında brend görünməsi](https://molavi.pro/az/notes/geo-scope-ai-visibility-benchmark)**
 - **[Süni intellekt cavablarında necə görünmək olar? GEO](https://molavi.pro/az/research/geo-scope-benchmark-frontier-models)**
+
+---
+
+## Yenilənmə Qeydləri (24 Dekabr 2026)
+
+- **AI Bot Tarama-İstinad Dövrəsi (`geo_scope.ai_bot_loop`):** IndexNow göndərişlərini, AI axtarış botu taramalarını və müşahidə olunan AI istinadlarını əlaqələndirən `correlate_crawl_and_citations()` əlavə edildi.

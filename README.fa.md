@@ -231,3 +231,9 @@ geo-scope measure --entities examples/public_demo/brands.json \
 
 - **[GEO-Scope؛ سنجش دیده شدن برند در هوش مصنوعی](https://molavi.pro/fa/notes/geo-scope-ai-visibility-benchmark)**
 - **[چگونه در پاسخ‌های هوش مصنوعی دیده شویم؟ راهنمای GEO](https://molavi.pro/fa/research/geo-scope-benchmark-frontier-models)**
+
+---
+
+## گزارش به‌روزرسانی (۳ دی ۱۴۰۵ / 2026-12-24)
+
+- **حلقه همبستگی خزش تا استناد AI (`geo_scope.ai_bot_loop`):** تابع `correlate_crawl_and_citations()` برای اتصال ارسال‌های IndexNow، لاگ خزش ربات‌های جستجوی AI و استنادهای واقعی در پاسخ مدل‌ها اضافه شد.

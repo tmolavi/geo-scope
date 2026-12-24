@@ -204,3 +204,9 @@ geo-scope parser evaluate --golden-set benchmark/golden_sets/v1
 
 - **[GEO-Scope: قياس ظهور العلامة في إجابات الذكاء الاصطناعي](https://molavi.pro/ar/notes/geo-scope-ai-visibility-benchmark)**
 - **[كيف تظهر علامتك في إجابات الذكاء الاصطناعي؟ دليل GEO](https://molavi.pro/ar/research/geo-scope-benchmark-frontier-models)**
+
+---
+
+## سجل التحديثات (24 ديسمبر 2026)
+
+- **حلقة ربط الزحف بالاستشهاد (`geo_scope.ai_bot_loop`):** إضافة `correlate_crawl_and_citations()` لربط إشعارات IndexNow وسجلات زحف روبوتات البحث والاستشهادات الفعلية في إجابات الذكاء الاصطناعي.
