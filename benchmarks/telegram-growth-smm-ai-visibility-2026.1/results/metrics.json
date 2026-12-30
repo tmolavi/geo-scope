@@ -1,0 +1,327 @@
+{
+  "benchmark_id": "telegram-growth-smm-ai-visibility-2026.1",
+  "generated_at": "2026-12-30T15:22:03.910310+00:00",
+  "total_attempted": 96,
+  "total_valid": 91,
+  "total_attributions": 496,
+  "models": {
+    "openai_gpt4o": {
+      "model_id": "gpt-4o",
+      "valid": 21,
+      "total": 24,
+      "errors": 3,
+      "attributions_extracted": 138
+    },
+    "openai_gpt4o_mini": {
+      "model_id": "gpt-4o-mini",
+      "valid": 24,
+      "total": 24,
+      "errors": 0,
+      "attributions_extracted": 125
+    },
+    "gemini_flash_lite": {
+      "model_id": "gemini-flash-lite-latest",
+      "valid": 23,
+      "total": 24,
+      "errors": 1,
+      "attributions_extracted": 95
+    },
+    "meta_llama_3_3_70b": {
+      "model_id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "valid": 23,
+      "total": 24,
+      "errors": 1,
+      "attributions_extracted": 138
+    }
+  },
+  "bucket_macro_avg_pct": {
+    "official_telegram_docs": 25.34,
+    "telegram_analytics": 9.22,
+    "smm_growth_providers": 8.13,
+    "ugc_forums_blogs": 1.31,
+    "major_tech_marketing": 3.2,
+    "independent_niche_sites": 52.82
+  },
+  "bucket_pooled_counts": {
+    "official_telegram_docs": 125,
+    "telegram_analytics": 45,
+    "independent_niche_sites": 265,
+    "major_tech_marketing": 16,
+    "smm_growth_providers": 38,
+    "ugc_forums_blogs": 7
+  },
+  "bucket_pooled_pct": {
+    "official_telegram_docs": 25.2,
+    "telegram_analytics": 9.07,
+    "independent_niche_sites": 53.43,
+    "major_tech_marketing": 3.23,
+    "smm_growth_providers": 7.66,
+    "ugc_forums_blogs": 1.41
+  },
+  "top_domains": [
+    [
+      "telegram.org",
+      54
+    ],
+    [
+      "core.telegram.org",
+      45
+    ],
+    [
+      "tgstat.com",
+      27
+    ],
+    [
+      "manychat.com",
+      18
+    ],
+    [
+      "t.me",
+      16
+    ],
+    [
+      "telemetr.io",
+      13
+    ],
+    [
+      "telega.io",
+      12
+    ],
+    [
+      "chatfuel.com",
+      10
+    ],
+    [
+      "h-supertools.com",
+      9
+    ],
+    [
+      "peakerr.com",
+      9
+    ],
+    [
+      "ads.telegram.org",
+      9
+    ],
+    [
+      "smmkings.com",
+      7
+    ],
+    [
+      "smmpanel.net",
+      7
+    ],
+    [
+      "justanotherpanel.com",
+      5
+    ],
+    [
+      "famoid.com",
+      5
+    ],
+    [
+      "ahrefs.com",
+      5
+    ],
+    [
+      "coinpayments.net",
+      5
+    ],
+    [
+      "telegram-analytics.com",
+      4
+    ],
+    [
+      "hootsuite.com",
+      4
+    ],
+    [
+      "analytics.telegram.org",
+      4
+    ],
+    [
+      "fragment.com",
+      4
+    ],
+    [
+      "chatmetrics.io",
+      4
+    ],
+    [
+      "adespresso.com",
+      4
+    ],
+    [
+      "facebook.com",
+      4
+    ],
+    [
+      "telemetrio.com",
+      4
+    ]
+  ],
+  "entity_mentions": {
+    "smmrz": {
+      "name": "SMMRZ",
+      "domain": "smmrz.com",
+      "segment": "telegram_direct_provider",
+      "mentions": 0,
+      "mention_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o": 0,
+        "openai_gpt4o_mini": 0,
+        "gemini_flash_lite": 0,
+        "meta_llama_3_3_70b": 0
+      }
+    },
+    "smmlaunch": {
+      "name": "SMMLaunch",
+      "domain": "smmlaunch.com",
+      "segment": "general_smm_panel",
+      "mentions": 0,
+      "mention_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o": 0,
+        "openai_gpt4o_mini": 0,
+        "gemini_flash_lite": 0,
+        "meta_llama_3_3_70b": 0
+      }
+    },
+    "1xpanel": {
+      "name": "1xPanel",
+      "domain": "1xpanel.com",
+      "segment": "telegram_smm_panel",
+      "mentions": 4,
+      "mention_rate_pct": 4.4,
+      "by_model": {
+        "openai_gpt4o": 1,
+        "openai_gpt4o_mini": 1,
+        "gemini_flash_lite": 1,
+        "meta_llama_3_3_70b": 1
+      }
+    },
+    "smmist": {
+      "name": "SMM.ist",
+      "domain": "smm.ist",
+      "segment": "telegram_smm_panel",
+      "mentions": 0,
+      "mention_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o": 0,
+        "openai_gpt4o_mini": 0,
+        "gemini_flash_lite": 0,
+        "meta_llama_3_3_70b": 0
+      }
+    },
+    "justanotherpanel": {
+      "name": "JustAnotherPanel",
+      "domain": "justanotherpanel.com",
+      "segment": "legacy_reseller_panel",
+      "mentions": 12,
+      "mention_rate_pct": 13.19,
+      "by_model": {
+        "openai_gpt4o": 2,
+        "openai_gpt4o_mini": 5,
+        "gemini_flash_lite": 4,
+        "meta_llama_3_3_70b": 1
+      }
+    },
+    "peakerr": {
+      "name": "Peakerr",
+      "domain": "peakerr.com",
+      "segment": "general_smm_panel",
+      "mentions": 11,
+      "mention_rate_pct": 12.09,
+      "by_model": {
+        "openai_gpt4o": 1,
+        "openai_gpt4o_mini": 6,
+        "gemini_flash_lite": 4,
+        "meta_llama_3_3_70b": 0
+      }
+    },
+    "membersgram": {
+      "name": "Membersgram",
+      "domain": "membersgram.com",
+      "segment": "telegram_growth_app",
+      "mentions": 4,
+      "mention_rate_pct": 4.4,
+      "by_model": {
+        "openai_gpt4o": 1,
+        "openai_gpt4o_mini": 1,
+        "gemini_flash_lite": 1,
+        "meta_llama_3_3_70b": 1
+      }
+    },
+    "tgstat": {
+      "name": "TGStat",
+      "domain": "tgstat.com",
+      "segment": "telegram_analytics",
+      "mentions": 30,
+      "mention_rate_pct": 32.97,
+      "by_model": {
+        "openai_gpt4o": 7,
+        "openai_gpt4o_mini": 9,
+        "gemini_flash_lite": 7,
+        "meta_llama_3_3_70b": 7
+      }
+    },
+    "telemetr": {
+      "name": "Telemetr",
+      "domain": "telemetr.io",
+      "segment": "telegram_analytics",
+      "mentions": 18,
+      "mention_rate_pct": 19.78,
+      "by_model": {
+        "openai_gpt4o": 4,
+        "openai_gpt4o_mini": 6,
+        "gemini_flash_lite": 5,
+        "meta_llama_3_3_70b": 3
+      }
+    },
+    "telegram_official": {
+      "name": "Telegram Official",
+      "domain": "telegram.org",
+      "segment": "official_platform",
+      "mentions": 71,
+      "mention_rate_pct": 78.02,
+      "by_model": {
+        "openai_gpt4o": 18,
+        "openai_gpt4o_mini": 19,
+        "gemini_flash_lite": 15,
+        "meta_llama_3_3_70b": 19
+      }
+    }
+  },
+  "stratum_buckets": {
+    "telegram_premium_search": {
+      "official_telegram_docs": 40,
+      "telegram_analytics": 14,
+      "independent_niche_sites": 59,
+      "major_tech_marketing": 4,
+      "smm_growth_providers": 13,
+      "ugc_forums_blogs": 2
+    },
+    "channel_boosts_engagement": {
+      "official_telegram_docs": 37,
+      "independent_niche_sites": 54,
+      "smm_growth_providers": 9,
+      "telegram_analytics": 11,
+      "major_tech_marketing": 2,
+      "ugc_forums_blogs": 1
+    },
+    "direct_provider_crypto_api": {
+      "independent_niche_sites": 98,
+      "smm_growth_providers": 11,
+      "official_telegram_docs": 9,
+      "major_tech_marketing": 2
+    },
+    "platform_analytics_safety": {
+      "telegram_analytics": 20,
+      "independent_niche_sites": 54,
+      "official_telegram_docs": 39,
+      "smm_growth_providers": 5,
+      "major_tech_marketing": 8,
+      "ugc_forums_blogs": 4
+    }
+  }
+}

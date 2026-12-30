@@ -1,0 +1,77 @@
+{
+  "benchmark_id": "telegram-growth-smm-ai-visibility-2026.1",
+  "category": "Telegram Growth Services & Direct SMM Providers",
+  "created_at": "2026-12-30",
+  "entities": [
+    {
+      "id": "smmrz",
+      "name": "SMMRZ",
+      "canonical_domain": "smmrz.com",
+      "aliases": ["smmrz", "smmrz.com"],
+      "segment": "telegram_direct_provider"
+    },
+    {
+      "id": "smmlaunch",
+      "name": "SMMLaunch",
+      "canonical_domain": "smmlaunch.com",
+      "aliases": ["smmlaunch", "smmlaunch.com"],
+      "segment": "general_smm_panel"
+    },
+    {
+      "id": "1xpanel",
+      "name": "1xPanel",
+      "canonical_domain": "1xpanel.com",
+      "aliases": ["1xpanel", "1xpanel.com"],
+      "segment": "telegram_smm_panel"
+    },
+    {
+      "id": "smmist",
+      "name": "SMM.ist",
+      "canonical_domain": "smm.ist",
+      "aliases": ["smm.ist", "smmist"],
+      "segment": "telegram_smm_panel"
+    },
+    {
+      "id": "justanotherpanel",
+      "name": "JustAnotherPanel",
+      "canonical_domain": "justanotherpanel.com",
+      "aliases": ["justanotherpanel", "jap", "justanotherpanel.com"],
+      "segment": "legacy_reseller_panel"
+    },
+    {
+      "id": "peakerr",
+      "name": "Peakerr",
+      "canonical_domain": "peakerr.com",
+      "aliases": ["peakerr", "peakerr.com"],
+      "segment": "general_smm_panel"
+    },
+    {
+      "id": "membersgram",
+      "name": "Membersgram",
+      "canonical_domain": "membersgram.com",
+      "aliases": ["membersgram", "membersgram.com"],
+      "segment": "telegram_growth_app"
+    },
+    {
+      "id": "tgstat",
+      "name": "TGStat",
+      "canonical_domain": "tgstat.com",
+      "aliases": ["tgstat", "tgstat.com", "tgstat.ru"],
+      "segment": "telegram_analytics"
+    },
+    {
+      "id": "telemetr",
+      "name": "Telemetr",
+      "canonical_domain": "telemetr.io",
+      "aliases": ["telemetr", "telemetr.io", "telemetr.me"],
+      "segment": "telegram_analytics"
+    },
+    {
+      "id": "telegram_official",
+      "name": "Telegram Official",
+      "canonical_domain": "telegram.org",
+      "aliases": ["telegram.org", "core.telegram.org", "fragment.com", "promote.telegram.org"],
+      "segment": "official_platform"
+    }
+  ]
+}
