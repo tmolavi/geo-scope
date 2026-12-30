@@ -4,7 +4,7 @@ Empirical **GEO-Scope** benchmark measuring how frontier commercial LLMs and ope
 
 - **Author:** [Taqi Molavi](https://molavi.pro)
 - **Research Write-ups:** [Molavi.pro (EN)](https://molavi.pro/research/telegram-growth-smm-ai-visibility-2026-1) · [فارسی](https://molavi.pro/fa/research/telegram-growth-smm-ai-visibility-2026-1) · [Türkçe](https://molavi.pro/tr/research/telegram-growth-smm-ai-visibility-2026-1) · [العربية](https://molavi.pro/ar/research/telegram-growth-smm-ai-visibility-2026-1) · [Azərbaycanca](https://molavi.pro/az/research/telegram-growth-smm-ai-visibility-2026-1)
-- **Industry Partner Analysis:** [SMMRZ Telegram SMM AI Visibility Report (2026)](https://smmrz.com/telegram-smm-ai-visibility-benchmark-2026)
+- **Industry Partner Analysis:** [SMMRZ Telegram SMM AI Visibility Report (2026)](https://smmrz.com/telegram-smm-panel)
 - **Methodology:** [`methodology.md`](./methodology.md)
 - **Prompt Bank:** [`prompts.jsonl`](./prompts.jsonl) (24 queries across 4 strata)
 - **Tracked Entities:** [`entities.json`](./entities.json) (10 ecosystem entities)
