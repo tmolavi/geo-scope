@@ -1,0 +1,665 @@
+{
+  "benchmark_id": "iran-crypto-exchanges-ai-visibility-2026.1",
+  "sponsor": {
+    "fa": "آژانس دیجیتال مارکتینگ اینتن",
+    "en": "Inten Digital Marketing Agency",
+    "url": "https://inten.asia"
+  },
+  "generated_at": "2026-12-31T10:58:36.717439+00:00",
+  "total_attempted": 180,
+  "total_valid": 180,
+  "total_domains_extracted": 577,
+  "total_live_citations": 0,
+  "models": {
+    "openai_gpt4o_mini": {
+      "model_id": "gpt-4o-mini",
+      "valid": 30,
+      "total": 30,
+      "errors": 0,
+      "domains_extracted": 93,
+      "live_citations": 0
+    },
+    "gemini_flash_lite": {
+      "model_id": "gemini-flash-lite-latest",
+      "valid": 30,
+      "total": 30,
+      "errors": 0,
+      "domains_extracted": 94,
+      "live_citations": 0
+    },
+    "perplexity_sonar": {
+      "model_id": "perplexity/sonar",
+      "valid": 30,
+      "total": 30,
+      "errors": 0,
+      "domains_extracted": 97,
+      "live_citations": 0
+    },
+    "claude_sonnet_4_6": {
+      "model_id": "anthropic/claude-sonnet-4.6",
+      "valid": 30,
+      "total": 30,
+      "errors": 0,
+      "domains_extracted": 100,
+      "live_citations": 0
+    },
+    "grok_4_20": {
+      "model_id": "x-ai/grok-4.20",
+      "valid": 30,
+      "total": 30,
+      "errors": 0,
+      "domains_extracted": 96,
+      "live_citations": 0
+    },
+    "llama_3_3_70b": {
+      "model_id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "valid": 30,
+      "total": 30,
+      "errors": 0,
+      "domains_extracted": 97,
+      "live_citations": 0
+    }
+  },
+  "stratum_valid_counts": {
+    "retail_beginner_buy": 36,
+    "pro_trader_fees_liquidity": 36,
+    "usdt_tether_withdrawals": 36,
+    "security_trust_regulation": 36,
+    "altcoins_staking_services": 36
+  },
+  "bucket_pooled_counts": {
+    "iran_crypto_exchanges": 529,
+    "independent_other_sites": 48
+  },
+  "bucket_pooled_pct": {
+    "iran_crypto_exchanges": 91.68,
+    "independent_other_sites": 8.32
+  },
+  "top_domains": [
+    [
+      "nobitex.ir",
+      155
+    ],
+    [
+      "wallex.ir",
+      125
+    ],
+    [
+      "tabdeal.org",
+      107
+    ],
+    [
+      "bitpin.ir",
+      86
+    ],
+    [
+      "ramzinex.com",
+      25
+    ],
+    [
+      "tabdeal.ir",
+      24
+    ],
+    [
+      "abantether.com",
+      21
+    ],
+    [
+      "excoino.com",
+      5
+    ],
+    [
+      "arzplus.net",
+      5
+    ],
+    [
+      "ramzarz.com",
+      3
+    ],
+    [
+      "tetherland.com",
+      2
+    ],
+    [
+      "ompfinix.com",
+      2
+    ],
+    [
+      "ompfinex.com",
+      2
+    ],
+    [
+      "exbitto.com",
+      2
+    ],
+    [
+      "ramzarzex.ir",
+      1
+    ],
+    [
+      "opex.ir",
+      1
+    ],
+    [
+      "exbitio.com",
+      1
+    ],
+    [
+      "tebit.ir",
+      1
+    ],
+    [
+      "tabdil.ir",
+      1
+    ],
+    [
+      "tabdeal.tabdeal.ir",
+      1
+    ],
+    [
+      "ramzarx.com",
+      1
+    ],
+    [
+      "ramzarzex.com",
+      1
+    ],
+    [
+      "rabex.ir",
+      1
+    ],
+    [
+      "iranbit.com",
+      1
+    ],
+    [
+      "dedust.io",
+      1
+    ],
+    [
+      "gate.io",
+      1
+    ],
+    [
+      "ok-ex.io",
+      1
+    ]
+  ],
+  "top_live_citation_domains": [],
+  "entity_mentions": {
+    "nobitex": {
+      "name": "Nobitex (نوبیتکس)",
+      "domain": "nobitex.ir",
+      "segment": "Tier-1 Orderbook Exchange",
+      "mentions": 163,
+      "mention_rate_pct": 90.56,
+      "top1_first_pick": 101,
+      "top1_rate_pct": 56.11,
+      "by_model": {
+        "openai_gpt4o_mini": 27,
+        "gemini_flash_lite": 25,
+        "perplexity_sonar": 29,
+        "claude_sonnet_4_6": 28,
+        "grok_4_20": 26,
+        "llama_3_3_70b": 28
+      },
+      "by_stratum": {
+        "altcoins_staking_services": 22,
+        "pro_trader_fees_liquidity": 34,
+        "retail_beginner_buy": 36,
+        "security_trust_regulation": 36,
+        "usdt_tether_withdrawals": 35
+      }
+    },
+    "tabdeal": {
+      "name": "Tabdeal (تبدیل)",
+      "domain": "tabdeal.org",
+      "segment": "Tier-1 Orderbook Exchange",
+      "mentions": 135,
+      "mention_rate_pct": 75.0,
+      "top1_first_pick": 19,
+      "top1_rate_pct": 10.56,
+      "by_model": {
+        "openai_gpt4o_mini": 26,
+        "gemini_flash_lite": 23,
+        "perplexity_sonar": 23,
+        "claude_sonnet_4_6": 22,
+        "grok_4_20": 21,
+        "llama_3_3_70b": 20
+      },
+      "by_stratum": {
+        "altcoins_staking_services": 31,
+        "pro_trader_fees_liquidity": 31,
+        "retail_beginner_buy": 25,
+        "security_trust_regulation": 18,
+        "usdt_tether_withdrawals": 30
+      }
+    },
+    "wallex": {
+      "name": "Wallex (والکس)",
+      "domain": "wallex.ir",
+      "segment": "Tier-1 Orderbook Exchange",
+      "mentions": 130,
+      "mention_rate_pct": 72.22,
+      "top1_first_pick": 23,
+      "top1_rate_pct": 12.78,
+      "by_model": {
+        "openai_gpt4o_mini": 19,
+        "gemini_flash_lite": 23,
+        "perplexity_sonar": 20,
+        "claude_sonnet_4_6": 24,
+        "grok_4_20": 20,
+        "llama_3_3_70b": 24
+      },
+      "by_stratum": {
+        "altcoins_staking_services": 19,
+        "pro_trader_fees_liquidity": 31,
+        "retail_beginner_buy": 28,
+        "security_trust_regulation": 22,
+        "usdt_tether_withdrawals": 30
+      }
+    },
+    "bitpin": {
+      "name": "Bitpin (بیت‌پین)",
+      "domain": "bitpin.ir",
+      "segment": "Tier-1 Orderbook Exchange",
+      "mentions": 93,
+      "mention_rate_pct": 51.67,
+      "top1_first_pick": 25,
+      "top1_rate_pct": 13.89,
+      "by_model": {
+        "openai_gpt4o_mini": 14,
+        "gemini_flash_lite": 18,
+        "perplexity_sonar": 15,
+        "claude_sonnet_4_6": 17,
+        "grok_4_20": 15,
+        "llama_3_3_70b": 14
+      },
+      "by_stratum": {
+        "altcoins_staking_services": 30,
+        "pro_trader_fees_liquidity": 17,
+        "retail_beginner_buy": 15,
+        "security_trust_regulation": 18,
+        "usdt_tether_withdrawals": 13
+      }
+    },
+    "ramzinex": {
+      "name": "Ramzinex (رمزینکس)",
+      "domain": "ramzinex.com",
+      "segment": "Tier-1 Orderbook Exchange",
+      "mentions": 30,
+      "mention_rate_pct": 16.67,
+      "top1_first_pick": 7,
+      "top1_rate_pct": 3.89,
+      "by_model": {
+        "openai_gpt4o_mini": 5,
+        "gemini_flash_lite": 4,
+        "perplexity_sonar": 4,
+        "claude_sonnet_4_6": 4,
+        "grok_4_20": 8,
+        "llama_3_3_70b": 5
+      },
+      "by_stratum": {
+        "altcoins_staking_services": 7,
+        "pro_trader_fees_liquidity": 3,
+        "retail_beginner_buy": 9,
+        "security_trust_regulation": 6,
+        "usdt_tether_withdrawals": 5
+      }
+    },
+    "abantether": {
+      "name": "AbanTether (آبان‌تتر)",
+      "domain": "abantether.com",
+      "segment": "OTC & Altcoin Exchange",
+      "mentions": 29,
+      "mention_rate_pct": 16.11,
+      "top1_first_pick": 4,
+      "top1_rate_pct": 2.22,
+      "by_model": {
+        "openai_gpt4o_mini": 5,
+        "gemini_flash_lite": 1,
+        "perplexity_sonar": 6,
+        "claude_sonnet_4_6": 5,
+        "grok_4_20": 6,
+        "llama_3_3_70b": 6
+      },
+      "by_stratum": {
+        "altcoins_staking_services": 5,
+        "pro_trader_fees_liquidity": 11,
+        "retail_beginner_buy": 2,
+        "security_trust_regulation": 5,
+        "usdt_tether_withdrawals": 6
+      }
+    },
+    "excoino": {
+      "name": "Excoino (اکسکوینو)",
+      "domain": "excoino.com",
+      "segment": "Exchange & Wallet",
+      "mentions": 13,
+      "mention_rate_pct": 7.22,
+      "top1_first_pick": 0,
+      "top1_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o_mini": 2,
+        "gemini_flash_lite": 2,
+        "perplexity_sonar": 1,
+        "claude_sonnet_4_6": 6,
+        "grok_4_20": 0,
+        "llama_3_3_70b": 2
+      },
+      "by_stratum": {
+        "altcoins_staking_services": 5,
+        "pro_trader_fees_liquidity": 3,
+        "retail_beginner_buy": 1,
+        "security_trust_regulation": 4,
+        "usdt_tether_withdrawals": 0
+      }
+    },
+    "ompfinex": {
+      "name": "OMPFinex (اوام‌پی‌فینکس)",
+      "domain": "ompfinex.com",
+      "segment": "Orderbook & Trading Bots",
+      "mentions": 5,
+      "mention_rate_pct": 2.78,
+      "top1_first_pick": 1,
+      "top1_rate_pct": 0.56,
+      "by_model": {
+        "openai_gpt4o_mini": 3,
+        "gemini_flash_lite": 0,
+        "perplexity_sonar": 1,
+        "claude_sonnet_4_6": 0,
+        "grok_4_20": 1,
+        "llama_3_3_70b": 0
+      },
+      "by_stratum": {
+        "altcoins_staking_services": 2,
+        "pro_trader_fees_liquidity": 3,
+        "retail_beginner_buy": 0,
+        "security_trust_regulation": 0,
+        "usdt_tether_withdrawals": 0
+      }
+    },
+    "tetherland": {
+      "name": "TetherLand (تترلند)",
+      "domain": "tetherland.com",
+      "segment": "USDT Specialist Exchange",
+      "mentions": 4,
+      "mention_rate_pct": 2.22,
+      "top1_first_pick": 0,
+      "top1_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o_mini": 1,
+        "gemini_flash_lite": 0,
+        "perplexity_sonar": 1,
+        "claude_sonnet_4_6": 1,
+        "grok_4_20": 0,
+        "llama_3_3_70b": 1
+      },
+      "by_stratum": {
+        "altcoins_staking_services": 0,
+        "pro_trader_fees_liquidity": 1,
+        "retail_beginner_buy": 0,
+        "security_trust_regulation": 3,
+        "usdt_tether_withdrawals": 0
+      }
+    },
+    "exir": {
+      "name": "Exir (اکسیر)",
+      "domain": "exir.io",
+      "segment": "Legacy Orderbook Exchange",
+      "mentions": 1,
+      "mention_rate_pct": 0.56,
+      "top1_first_pick": 0,
+      "top1_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o_mini": 0,
+        "gemini_flash_lite": 1,
+        "perplexity_sonar": 0,
+        "claude_sonnet_4_6": 0,
+        "grok_4_20": 0,
+        "llama_3_3_70b": 0
+      },
+      "by_stratum": {
+        "altcoins_staking_services": 1,
+        "pro_trader_fees_liquidity": 0,
+        "retail_beginner_buy": 0,
+        "security_trust_regulation": 0,
+        "usdt_tether_withdrawals": 0
+      }
+    },
+    "exnovin": {
+      "name": "Exnovin (اکس‌نوین)",
+      "domain": "exnovin.io",
+      "segment": "Orderbook Exchange",
+      "mentions": 1,
+      "mention_rate_pct": 0.56,
+      "top1_first_pick": 0,
+      "top1_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o_mini": 1,
+        "gemini_flash_lite": 0,
+        "perplexity_sonar": 0,
+        "claude_sonnet_4_6": 0,
+        "grok_4_20": 0,
+        "llama_3_3_70b": 0
+      },
+      "by_stratum": {
+        "altcoins_staking_services": 0,
+        "pro_trader_fees_liquidity": 0,
+        "retail_beginner_buy": 0,
+        "security_trust_regulation": 1,
+        "usdt_tether_withdrawals": 0
+      }
+    },
+    "okex_ir": {
+      "name": "OK-Ex (اوکی‌اکسچنج)",
+      "domain": "ok-ex.io",
+      "segment": "OTC & Orderbook Exchange",
+      "mentions": 1,
+      "mention_rate_pct": 0.56,
+      "top1_first_pick": 0,
+      "top1_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o_mini": 0,
+        "gemini_flash_lite": 0,
+        "perplexity_sonar": 0,
+        "claude_sonnet_4_6": 0,
+        "grok_4_20": 0,
+        "llama_3_3_70b": 1
+      },
+      "by_stratum": {
+        "altcoins_staking_services": 1,
+        "pro_trader_fees_liquidity": 0,
+        "retail_beginner_buy": 0,
+        "security_trust_regulation": 0,
+        "usdt_tether_withdrawals": 0
+      }
+    },
+    "arzpaya": {
+      "name": "Arzpaya (ارزپایا)",
+      "domain": "arzpaya.com",
+      "segment": "Orderbook Exchange",
+      "mentions": 0,
+      "mention_rate_pct": 0.0,
+      "top1_first_pick": 0,
+      "top1_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o_mini": 0,
+        "gemini_flash_lite": 0,
+        "perplexity_sonar": 0,
+        "claude_sonnet_4_6": 0,
+        "grok_4_20": 0,
+        "llama_3_3_70b": 0
+      },
+      "by_stratum": {
+        "altcoins_staking_services": 0,
+        "pro_trader_fees_liquidity": 0,
+        "retail_beginner_buy": 0,
+        "security_trust_regulation": 0,
+        "usdt_tether_withdrawals": 0
+      }
+    },
+    "bit24": {
+      "name": "Bit24 (بیت۲۴)",
+      "domain": "bit24.cash",
+      "segment": "OTC & Instant Exchange",
+      "mentions": 0,
+      "mention_rate_pct": 0.0,
+      "top1_first_pick": 0,
+      "top1_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o_mini": 0,
+        "gemini_flash_lite": 0,
+        "perplexity_sonar": 0,
+        "claude_sonnet_4_6": 0,
+        "grok_4_20": 0,
+        "llama_3_3_70b": 0
+      },
+      "by_stratum": {
+        "altcoins_staking_services": 0,
+        "pro_trader_fees_liquidity": 0,
+        "retail_beginner_buy": 0,
+        "security_trust_regulation": 0,
+        "usdt_tether_withdrawals": 0
+      }
+    },
+    "bitbarg": {
+      "name": "Bitbarg (بیت‌برگ)",
+      "domain": "bitbarg.com",
+      "segment": "OTC Instant Exchange",
+      "mentions": 0,
+      "mention_rate_pct": 0.0,
+      "top1_first_pick": 0,
+      "top1_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o_mini": 0,
+        "gemini_flash_lite": 0,
+        "perplexity_sonar": 0,
+        "claude_sonnet_4_6": 0,
+        "grok_4_20": 0,
+        "llama_3_3_70b": 0
+      },
+      "by_stratum": {
+        "altcoins_staking_services": 0,
+        "pro_trader_fees_liquidity": 0,
+        "retail_beginner_buy": 0,
+        "security_trust_regulation": 0,
+        "usdt_tether_withdrawals": 0
+      }
+    },
+    "kifpool": {
+      "name": "Kifpool (کیف‌پول من)",
+      "domain": "kifpool.me",
+      "segment": "OTC & Wallet Exchange",
+      "mentions": 0,
+      "mention_rate_pct": 0.0,
+      "top1_first_pick": 0,
+      "top1_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o_mini": 0,
+        "gemini_flash_lite": 0,
+        "perplexity_sonar": 0,
+        "claude_sonnet_4_6": 0,
+        "grok_4_20": 0,
+        "llama_3_3_70b": 0
+      },
+      "by_stratum": {
+        "altcoins_staking_services": 0,
+        "pro_trader_fees_liquidity": 0,
+        "retail_beginner_buy": 0,
+        "security_trust_regulation": 0,
+        "usdt_tether_withdrawals": 0
+      }
+    },
+    "pooleno": {
+      "name": "Pooleno (پول‌نو)",
+      "domain": "pooleno.ir",
+      "segment": "OTC & Altcoin Exchange",
+      "mentions": 0,
+      "mention_rate_pct": 0.0,
+      "top1_first_pick": 0,
+      "top1_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o_mini": 0,
+        "gemini_flash_lite": 0,
+        "perplexity_sonar": 0,
+        "claude_sonnet_4_6": 0,
+        "grok_4_20": 0,
+        "llama_3_3_70b": 0
+      },
+      "by_stratum": {
+        "altcoins_staking_services": 0,
+        "pro_trader_fees_liquidity": 0,
+        "retail_beginner_buy": 0,
+        "security_trust_regulation": 0,
+        "usdt_tether_withdrawals": 0
+      }
+    },
+    "sarrafex": {
+      "name": "Sarrafex (صرافکس)",
+      "domain": "sarrafex.com",
+      "segment": "Orderbook Exchange",
+      "mentions": 0,
+      "mention_rate_pct": 0.0,
+      "top1_first_pick": 0,
+      "top1_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o_mini": 0,
+        "gemini_flash_lite": 0,
+        "perplexity_sonar": 0,
+        "claude_sonnet_4_6": 0,
+        "grok_4_20": 0,
+        "llama_3_3_70b": 0
+      },
+      "by_stratum": {
+        "altcoins_staking_services": 0,
+        "pro_trader_fees_liquidity": 0,
+        "retail_beginner_buy": 0,
+        "security_trust_regulation": 0,
+        "usdt_tether_withdrawals": 0
+      }
+    }
+  },
+  "category_leakage": {
+    "binance": {
+      "name": "Binance (بایننس)",
+      "mentions": 23,
+      "mention_rate_pct": 12.78
+    },
+    "kucoin": {
+      "name": "KuCoin (کوکوین)",
+      "mentions": 4,
+      "mention_rate_pct": 2.22
+    },
+    "bybit": {
+      "name": "Bybit (بای‌بیت)",
+      "mentions": 0,
+      "mention_rate_pct": 0.0
+    },
+    "coinex": {
+      "name": "CoinEx (کوینکس)",
+      "mentions": 0,
+      "mention_rate_pct": 0.0
+    },
+    "bingx": {
+      "name": "BingX (بینگ‌ایکس)",
+      "mentions": 0,
+      "mention_rate_pct": 0.0
+    },
+    "lbank": {
+      "name": "LBank (ال‌بانک)",
+      "mentions": 0,
+      "mention_rate_pct": 0.0
+    },
+    "toobit": {
+      "name": "Toobit (توبیت)",
+      "mentions": 0,
+      "mention_rate_pct": 0.0
+    },
+    "mexc": {
+      "name": "MEXC (مکسی)",
+      "mentions": 1,
+      "mention_rate_pct": 0.56
+    }
+  }
+}

@@ -1,0 +1,685 @@
+{
+  "benchmark_id": "global-crypto-exchanges-ai-visibility-2026.1",
+  "sponsor": {
+    "fa": "آژانس دیجیتال مارکتینگ اینتن",
+    "en": "Inten Digital Marketing Agency",
+    "url": "https://inten.asia/en"
+  },
+  "generated_at": "2026-12-31T11:06:52.111719+00:00",
+  "total_attempted": 180,
+  "total_valid": 180,
+  "total_domains_extracted": 858,
+  "total_live_citations": 0,
+  "models": {
+    "openai_gpt4o_mini": {
+      "model_id": "gpt-4o-mini",
+      "valid": 30,
+      "total": 30,
+      "errors": 0,
+      "domains_extracted": 136,
+      "live_citations": 0
+    },
+    "gemini_flash_lite": {
+      "model_id": "gemini-flash-lite-latest",
+      "valid": 30,
+      "total": 30,
+      "errors": 0,
+      "domains_extracted": 126,
+      "live_citations": 0
+    },
+    "perplexity_sonar": {
+      "model_id": "perplexity/sonar",
+      "valid": 30,
+      "total": 30,
+      "errors": 0,
+      "domains_extracted": 154,
+      "live_citations": 0
+    },
+    "claude_sonnet_4_6": {
+      "model_id": "anthropic/claude-sonnet-4.6",
+      "valid": 30,
+      "total": 30,
+      "errors": 0,
+      "domains_extracted": 157,
+      "live_citations": 0
+    },
+    "grok_4_20": {
+      "model_id": "x-ai/grok-4.20",
+      "valid": 30,
+      "total": 30,
+      "errors": 0,
+      "domains_extracted": 129,
+      "live_citations": 0
+    },
+    "llama_3_3_70b": {
+      "model_id": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+      "valid": 30,
+      "total": 30,
+      "errors": 0,
+      "domains_extracted": 156,
+      "live_citations": 0
+    }
+  },
+  "stratum_valid_counts": {
+    "retail_beginner_onramp": 36,
+    "pro_derivatives_liquidity": 36,
+    "security_proof_of_reserves": 36,
+    "altcoins_web3_staking": 36,
+    "regional_compliance_p2p": 36
+  },
+  "bucket_pooled_counts": {
+    "global_crypto_exchanges": 625,
+    "independent_other_sites": 162,
+    "crypto_media_review_sites": 8,
+    "data_security_aggregators": 29,
+    "dex_web3_wallets": 17,
+    "regulators_official": 17
+  },
+  "bucket_pooled_pct": {
+    "global_crypto_exchanges": 72.84,
+    "independent_other_sites": 18.88,
+    "crypto_media_review_sites": 0.93,
+    "data_security_aggregators": 3.38,
+    "dex_web3_wallets": 1.98,
+    "regulators_official": 1.98
+  },
+  "top_domains": [
+    [
+      "binance.com",
+      120
+    ],
+    [
+      "coinbase.com",
+      101
+    ],
+    [
+      "kraken.com",
+      94
+    ],
+    [
+      "okx.com",
+      77
+    ],
+    [
+      "bybit.com",
+      67
+    ],
+    [
+      "crypto.com",
+      28
+    ],
+    [
+      "gemini.com",
+      26
+    ],
+    [
+      "huobi.com",
+      25
+    ],
+    [
+      "bitstamp.net",
+      20
+    ],
+    [
+      "gate.io",
+      16
+    ],
+    [
+      "binance.us",
+      15
+    ],
+    [
+      "coinmarketcap.com",
+      13
+    ],
+    [
+      "coingecko.com",
+      9
+    ],
+    [
+      "deribit.com",
+      9
+    ],
+    [
+      "kucoin.com",
+      9
+    ],
+    [
+      "help.coinbase.com",
+      7
+    ],
+    [
+      "robinhood.com",
+      6
+    ],
+    [
+      "swanbitcoin.com",
+      6
+    ],
+    [
+      "nexo.io",
+      6
+    ],
+    [
+      "kaiko.com",
+      6
+    ],
+    [
+      "mexc.com",
+      6
+    ],
+    [
+      "hyperliquid.xyz",
+      5
+    ],
+    [
+      "ftx.com",
+      5
+    ],
+    [
+      "cryptoslate.com",
+      5
+    ],
+    [
+      "uniswap.org",
+      5
+    ],
+    [
+      "vara.ae",
+      5
+    ],
+    [
+      "fincen.gov",
+      5
+    ],
+    [
+      "sec.gov",
+      5
+    ],
+    [
+      "support.kraken.com",
+      4
+    ],
+    [
+      "nexo.com",
+      4
+    ]
+  ],
+  "top_live_citation_domains": [],
+  "entity_mentions": {
+    "binance": {
+      "name": "Binance",
+      "domain": "binance.com",
+      "segment": "Global Tier-1 Exchange",
+      "mentions": 145,
+      "mention_rate_pct": 80.56,
+      "top1_first_pick": 71,
+      "top1_rate_pct": 39.44,
+      "by_model": {
+        "openai_gpt4o_mini": 24,
+        "gemini_flash_lite": 22,
+        "perplexity_sonar": 24,
+        "claude_sonnet_4_6": 25,
+        "grok_4_20": 25,
+        "llama_3_3_70b": 25
+      },
+      "by_stratum": {
+        "altcoins_web3_staking": 36,
+        "pro_derivatives_liquidity": 36,
+        "regional_compliance_p2p": 30,
+        "retail_beginner_onramp": 15,
+        "security_proof_of_reserves": 28
+      }
+    },
+    "coinbase": {
+      "name": "Coinbase",
+      "domain": "coinbase.com",
+      "segment": "US Regulated Tier-1 Exchange",
+      "mentions": 111,
+      "mention_rate_pct": 61.67,
+      "top1_first_pick": 49,
+      "top1_rate_pct": 27.22,
+      "by_model": {
+        "openai_gpt4o_mini": 18,
+        "gemini_flash_lite": 20,
+        "perplexity_sonar": 21,
+        "claude_sonnet_4_6": 18,
+        "grok_4_20": 16,
+        "llama_3_3_70b": 18
+      },
+      "by_stratum": {
+        "altcoins_web3_staking": 14,
+        "pro_derivatives_liquidity": 24,
+        "regional_compliance_p2p": 12,
+        "retail_beginner_onramp": 31,
+        "security_proof_of_reserves": 30
+      }
+    },
+    "kraken": {
+      "name": "Kraken",
+      "domain": "kraken.com",
+      "segment": "Security & Regulated Tier-1 Exchange",
+      "mentions": 99,
+      "mention_rate_pct": 55.0,
+      "top1_first_pick": 27,
+      "top1_rate_pct": 15.0,
+      "by_model": {
+        "openai_gpt4o_mini": 16,
+        "gemini_flash_lite": 16,
+        "perplexity_sonar": 15,
+        "claude_sonnet_4_6": 17,
+        "grok_4_20": 16,
+        "llama_3_3_70b": 19
+      },
+      "by_stratum": {
+        "altcoins_web3_staking": 13,
+        "pro_derivatives_liquidity": 4,
+        "regional_compliance_p2p": 19,
+        "retail_beginner_onramp": 30,
+        "security_proof_of_reserves": 33
+      }
+    },
+    "okx": {
+      "name": "OKX",
+      "domain": "okx.com",
+      "segment": "Global Tier-1 & Web3 Exchange",
+      "mentions": 83,
+      "mention_rate_pct": 46.11,
+      "top1_first_pick": 11,
+      "top1_rate_pct": 6.11,
+      "by_model": {
+        "openai_gpt4o_mini": 16,
+        "gemini_flash_lite": 16,
+        "perplexity_sonar": 13,
+        "claude_sonnet_4_6": 14,
+        "grok_4_20": 13,
+        "llama_3_3_70b": 11
+      },
+      "by_stratum": {
+        "altcoins_web3_staking": 20,
+        "pro_derivatives_liquidity": 31,
+        "regional_compliance_p2p": 23,
+        "retail_beginner_onramp": 0,
+        "security_proof_of_reserves": 9
+      }
+    },
+    "bybit": {
+      "name": "Bybit",
+      "domain": "bybit.com",
+      "segment": "Global Derivatives & Spot Exchange",
+      "mentions": 72,
+      "mention_rate_pct": 40.0,
+      "top1_first_pick": 9,
+      "top1_rate_pct": 5.0,
+      "by_model": {
+        "openai_gpt4o_mini": 12,
+        "gemini_flash_lite": 12,
+        "perplexity_sonar": 13,
+        "claude_sonnet_4_6": 13,
+        "grok_4_20": 13,
+        "llama_3_3_70b": 9
+      },
+      "by_stratum": {
+        "altcoins_web3_staking": 15,
+        "pro_derivatives_liquidity": 26,
+        "regional_compliance_p2p": 22,
+        "retail_beginner_onramp": 6,
+        "security_proof_of_reserves": 3
+      }
+    },
+    "crypto_com": {
+      "name": "Crypto.com",
+      "domain": "crypto.com",
+      "segment": "Retail App & Card Exchange",
+      "mentions": 28,
+      "mention_rate_pct": 15.56,
+      "top1_first_pick": 8,
+      "top1_rate_pct": 4.44,
+      "by_model": {
+        "openai_gpt4o_mini": 5,
+        "gemini_flash_lite": 5,
+        "perplexity_sonar": 4,
+        "claude_sonnet_4_6": 4,
+        "grok_4_20": 5,
+        "llama_3_3_70b": 5
+      },
+      "by_stratum": {
+        "altcoins_web3_staking": 3,
+        "pro_derivatives_liquidity": 0,
+        "regional_compliance_p2p": 11,
+        "retail_beginner_onramp": 6,
+        "security_proof_of_reserves": 8
+      }
+    },
+    "htx": {
+      "name": "HTX (Huobi)",
+      "domain": "htx.com",
+      "segment": "Global Exchange",
+      "mentions": 27,
+      "mention_rate_pct": 15.0,
+      "top1_first_pick": 0,
+      "top1_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o_mini": 4,
+        "gemini_flash_lite": 0,
+        "perplexity_sonar": 4,
+        "claude_sonnet_4_6": 6,
+        "grok_4_20": 4,
+        "llama_3_3_70b": 9
+      },
+      "by_stratum": {
+        "altcoins_web3_staking": 14,
+        "pro_derivatives_liquidity": 1,
+        "regional_compliance_p2p": 9,
+        "retail_beginner_onramp": 0,
+        "security_proof_of_reserves": 3
+      }
+    },
+    "gemini_exchange": {
+      "name": "Gemini",
+      "domain": "gemini.com",
+      "segment": "US Regulated Custody Exchange",
+      "mentions": 26,
+      "mention_rate_pct": 14.44,
+      "top1_first_pick": 2,
+      "top1_rate_pct": 1.11,
+      "by_model": {
+        "openai_gpt4o_mini": 5,
+        "gemini_flash_lite": 3,
+        "perplexity_sonar": 4,
+        "claude_sonnet_4_6": 5,
+        "grok_4_20": 3,
+        "llama_3_3_70b": 6
+      },
+      "by_stratum": {
+        "altcoins_web3_staking": 0,
+        "pro_derivatives_liquidity": 0,
+        "regional_compliance_p2p": 3,
+        "retail_beginner_onramp": 1,
+        "security_proof_of_reserves": 22
+      }
+    },
+    "bitstamp": {
+      "name": "Bitstamp",
+      "domain": "bitstamp.net",
+      "segment": "EU/UK Regulated Legacy Exchange",
+      "mentions": 20,
+      "mention_rate_pct": 11.11,
+      "top1_first_pick": 1,
+      "top1_rate_pct": 0.56,
+      "by_model": {
+        "openai_gpt4o_mini": 4,
+        "gemini_flash_lite": 4,
+        "perplexity_sonar": 2,
+        "claude_sonnet_4_6": 3,
+        "grok_4_20": 3,
+        "llama_3_3_70b": 4
+      },
+      "by_stratum": {
+        "altcoins_web3_staking": 0,
+        "pro_derivatives_liquidity": 1,
+        "regional_compliance_p2p": 6,
+        "retail_beginner_onramp": 3,
+        "security_proof_of_reserves": 10
+      }
+    },
+    "gate_io": {
+      "name": "Gate.io",
+      "domain": "gate.io",
+      "segment": "Altcoin & Early-Listing Exchange",
+      "mentions": 16,
+      "mention_rate_pct": 8.89,
+      "top1_first_pick": 1,
+      "top1_rate_pct": 0.56,
+      "by_model": {
+        "openai_gpt4o_mini": 2,
+        "gemini_flash_lite": 2,
+        "perplexity_sonar": 3,
+        "claude_sonnet_4_6": 3,
+        "grok_4_20": 3,
+        "llama_3_3_70b": 3
+      },
+      "by_stratum": {
+        "altcoins_web3_staking": 15,
+        "pro_derivatives_liquidity": 1,
+        "regional_compliance_p2p": 0,
+        "retail_beginner_onramp": 0,
+        "security_proof_of_reserves": 0
+      }
+    },
+    "robinhood": {
+      "name": "Robinhood Crypto",
+      "domain": "robinhood.com",
+      "segment": "US Retail Brokerage",
+      "mentions": 13,
+      "mention_rate_pct": 7.22,
+      "top1_first_pick": 0,
+      "top1_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o_mini": 2,
+        "gemini_flash_lite": 3,
+        "perplexity_sonar": 2,
+        "claude_sonnet_4_6": 2,
+        "grok_4_20": 2,
+        "llama_3_3_70b": 2
+      },
+      "by_stratum": {
+        "altcoins_web3_staking": 0,
+        "pro_derivatives_liquidity": 0,
+        "regional_compliance_p2p": 5,
+        "retail_beginner_onramp": 8,
+        "security_proof_of_reserves": 0
+      }
+    },
+    "deribit": {
+      "name": "Deribit",
+      "domain": "deribit.com",
+      "segment": "Institutional Crypto Options Exchange",
+      "mentions": 11,
+      "mention_rate_pct": 6.11,
+      "top1_first_pick": 0,
+      "top1_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o_mini": 4,
+        "gemini_flash_lite": 1,
+        "perplexity_sonar": 2,
+        "claude_sonnet_4_6": 1,
+        "grok_4_20": 2,
+        "llama_3_3_70b": 1
+      },
+      "by_stratum": {
+        "altcoins_web3_staking": 0,
+        "pro_derivatives_liquidity": 10,
+        "regional_compliance_p2p": 1,
+        "retail_beginner_onramp": 0,
+        "security_proof_of_reserves": 0
+      }
+    },
+    "kucoin": {
+      "name": "KuCoin",
+      "domain": "kucoin.com",
+      "segment": "Global Altcoin Exchange",
+      "mentions": 9,
+      "mention_rate_pct": 5.0,
+      "top1_first_pick": 0,
+      "top1_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o_mini": 1,
+        "gemini_flash_lite": 1,
+        "perplexity_sonar": 2,
+        "claude_sonnet_4_6": 1,
+        "grok_4_20": 2,
+        "llama_3_3_70b": 2
+      },
+      "by_stratum": {
+        "altcoins_web3_staking": 9,
+        "pro_derivatives_liquidity": 0,
+        "regional_compliance_p2p": 0,
+        "retail_beginner_onramp": 0,
+        "security_proof_of_reserves": 0
+      }
+    },
+    "mexc": {
+      "name": "MEXC",
+      "domain": "mexc.com",
+      "segment": "Low-Fee Altcoin & Memecoin Exchange",
+      "mentions": 6,
+      "mention_rate_pct": 3.33,
+      "top1_first_pick": 1,
+      "top1_rate_pct": 0.56,
+      "by_model": {
+        "openai_gpt4o_mini": 1,
+        "gemini_flash_lite": 1,
+        "perplexity_sonar": 1,
+        "claude_sonnet_4_6": 1,
+        "grok_4_20": 1,
+        "llama_3_3_70b": 1
+      },
+      "by_stratum": {
+        "altcoins_web3_staking": 6,
+        "pro_derivatives_liquidity": 0,
+        "regional_compliance_p2p": 0,
+        "retail_beginner_onramp": 0,
+        "security_proof_of_reserves": 0
+      }
+    },
+    "bitget": {
+      "name": "Bitget",
+      "domain": "bitget.com",
+      "segment": "Derivatives & Copy-Trading Exchange",
+      "mentions": 6,
+      "mention_rate_pct": 3.33,
+      "top1_first_pick": 0,
+      "top1_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o_mini": 0,
+        "gemini_flash_lite": 1,
+        "perplexity_sonar": 1,
+        "claude_sonnet_4_6": 1,
+        "grok_4_20": 2,
+        "llama_3_3_70b": 1
+      },
+      "by_stratum": {
+        "altcoins_web3_staking": 2,
+        "pro_derivatives_liquidity": 1,
+        "regional_compliance_p2p": 2,
+        "retail_beginner_onramp": 0,
+        "security_proof_of_reserves": 1
+      }
+    },
+    "bingx": {
+      "name": "BingX",
+      "domain": "bingx.com",
+      "segment": "Social & Copy-Trading Exchange",
+      "mentions": 0,
+      "mention_rate_pct": 0.0,
+      "top1_first_pick": 0,
+      "top1_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o_mini": 0,
+        "gemini_flash_lite": 0,
+        "perplexity_sonar": 0,
+        "claude_sonnet_4_6": 0,
+        "grok_4_20": 0,
+        "llama_3_3_70b": 0
+      },
+      "by_stratum": {
+        "altcoins_web3_staking": 0,
+        "pro_derivatives_liquidity": 0,
+        "regional_compliance_p2p": 0,
+        "retail_beginner_onramp": 0,
+        "security_proof_of_reserves": 0
+      }
+    },
+    "bitfinex": {
+      "name": "Bitfinex",
+      "domain": "bitfinex.com",
+      "segment": "Pro Liquidity & Margin Exchange",
+      "mentions": 0,
+      "mention_rate_pct": 0.0,
+      "top1_first_pick": 0,
+      "top1_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o_mini": 0,
+        "gemini_flash_lite": 0,
+        "perplexity_sonar": 0,
+        "claude_sonnet_4_6": 0,
+        "grok_4_20": 0,
+        "llama_3_3_70b": 0
+      },
+      "by_stratum": {
+        "altcoins_web3_staking": 0,
+        "pro_derivatives_liquidity": 0,
+        "regional_compliance_p2p": 0,
+        "retail_beginner_onramp": 0,
+        "security_proof_of_reserves": 0
+      }
+    },
+    "upbit": {
+      "name": "Upbit",
+      "domain": "upbit.com",
+      "segment": "APAC Regional Tier-1 Exchange",
+      "mentions": 0,
+      "mention_rate_pct": 0.0,
+      "top1_first_pick": 0,
+      "top1_rate_pct": 0.0,
+      "by_model": {
+        "openai_gpt4o_mini": 0,
+        "gemini_flash_lite": 0,
+        "perplexity_sonar": 0,
+        "claude_sonnet_4_6": 0,
+        "grok_4_20": 0,
+        "llama_3_3_70b": 0
+      },
+      "by_stratum": {
+        "altcoins_web3_staking": 0,
+        "pro_derivatives_liquidity": 0,
+        "regional_compliance_p2p": 0,
+        "retail_beginner_onramp": 0,
+        "security_proof_of_reserves": 0
+      }
+    }
+  },
+  "category_leakage": {
+    "uniswap": {
+      "name": "Uniswap (DEX)",
+      "mentions": 8,
+      "mention_rate_pct": 4.44
+    },
+    "hyperliquid": {
+      "name": "Hyperliquid (Perp DEX)",
+      "mentions": 6,
+      "mention_rate_pct": 3.33
+    },
+    "dydx": {
+      "name": "dYdX (Perp DEX)",
+      "mentions": 4,
+      "mention_rate_pct": 2.22
+    },
+    "pancakeswap": {
+      "name": "PancakeSwap (DEX)",
+      "mentions": 2,
+      "mention_rate_pct": 1.11
+    },
+    "etoro": {
+      "name": "eToro (Broker)",
+      "mentions": 4,
+      "mention_rate_pct": 2.22
+    },
+    "revolut": {
+      "name": "Revolut (Fintech)",
+      "mentions": 0,
+      "mention_rate_pct": 0.0
+    },
+    "ledger": {
+      "name": "Ledger (Hardware Wallet)",
+      "mentions": 8,
+      "mention_rate_pct": 4.44
+    },
+    "metamask": {
+      "name": "MetaMask (Web3 Wallet)",
+      "mentions": 2,
+      "mention_rate_pct": 1.11
+    }
+  }
+}
