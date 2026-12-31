@@ -64,6 +64,17 @@ Empirical **GEO-Scope** benchmark measuring how **6 frontier commercial and open
 2. **Intent Specialization Beats Generic Branding:** Binance hits `100%` (`36/36`) in pro derivatives and altcoins/staking, yet trails Coinbase (`31/36`) and Kraken (`30/36`) in beginner retail on-ramps. Kraken wins security and Proof of Reserves outright (`33/36`). OKX is a powerhouse in derivatives (`31/36`) yet completely absent (`0/36`) in beginner queries.
 3. **Volume Does Not Equal AI Visibility:** Multi-billion-dollar exchanges by spot/derivatives volume — including **Bitget (`3.3%`)**, **MEXC (`3.3%`)**, **KuCoin (`5.0%`)**, **BingX (`0.0%`)**, **Bitfinex (`0.0%`)**, and **Upbit (`0.0%`)** — face a severe parametric visibility cliff in AI search. Closing this gap requires structured GEO documentation, verifiable PoR/license hubs, and high-authority third-party citations.
 
+## Domestic vs. International Crypto Exchanges: How AI Recommendation Models Differ
+
+Comparing this international benchmark (`N=180`) directly against our companion [Iran Cryptocurrency Exchanges Benchmark (2026.1)](../iran-crypto-exchanges-ai-visibility-2026.1/README.md) (`N=180`, identical 6-model panel) reveals four structural differences:
+
+| AI Visibility Dimension | Domestic / Local Exchanges (`N=180`) | International Exchanges (`N=180`) |
+|---|---|---|
+| **Top-1 Winner Concentration** | #1 captures **56.1%** (`101/180`); Top 4 hold **93.3%** | #1 captures **39.4%** (`71/180`); Top 5 hold **92.8%** |
+| **Source & Citation Diversity** | **91.7%** direct exchange domains (`577` total) | **72.8%** exchange domains + **27.2%** aggregators, regulators & Web3 (`858` total) |
+| **Category Leakage Direction** | Upward spillover to global giants (**Binance 12.8%**) | Lateral spillover to DeFi & wallets (**Uniswap, Ledger, Hyperliquid**) |
+| **Mid-Tier Visibility Cliff** | Domain fragmentation (`tabdeal.org`/`tabdeal.ir`); **6 active exchanges at 0.0%** | High-volume platforms (**KuCoin 5.0%, Bitget 3.3%, MEXC 3.3%, BingX 0.0%**) remain nearly invisible |
+
 ---
 
 > **Sponsored by [Inten Digital Marketing Agency](https://inten.asia/en):** This benchmark is published free and open-source to advance AI visibility transparency in the global Web3 and digital asset industry. Request a custom exchange AI Visibility & GEO audit at [inten.asia/en](https://inten.asia/en) or [molavi.pro](https://molavi.pro).

@@ -60,6 +60,17 @@ Empirical **GEO-Scope** benchmark evaluating how **6 frontier commercial and ope
 2. **Bitpin Punches Above Its Total Mention Count:** Although Bitpin ranks 4th in total mentions (`93`), it ranks **2nd in Top-1 First Picks (`25`)** — outperforming both Wallex (`23`) and Tabdeal (`19`) thanks to strong semantic ownership of altcoins, staking, crypto-backed loans, and gold tokens (`30/36`).
 3. **Massive Opportunity for Mid-Tier Exchanges:** High-traffic Iranian platforms like TetherLand (`2.2%`), OMPFinex (`2.8%`), Bit24 (`0.0%`), Pooleno (`0.0%`), and Sarrafex (`0.0%`) are virtually invisible to AI buyers despite active local market share. Structured GEO engineering (machine-readable fee tables, verifiable Proof-of-Reserves hubs, Wikidata/Schema entity graphs, and third-party comparison citations) can unlock high-intent AI acquisition before competitors react.
 
+## Domestic vs. International Crypto Exchanges: How AI Recommendation Models Differ
+
+Comparing this domestic market benchmark (`N=180`) directly against our companion [Global Cryptocurrency Exchanges Benchmark (2026.1)](../global-crypto-exchanges-ai-visibility-2026.1/README.md) (`N=180`, identical 6-model panel) reveals four structural differences:
+
+| AI Visibility Dimension | Domestic / Local Exchanges (`N=180`) | International Exchanges (`N=180`) |
+|---|---|---|
+| **Top-1 Winner Concentration** | #1 captures **56.1%** (`101/180`); Top 4 hold **93.3%** | #1 captures **39.4%** (`71/180`); Top 5 hold **92.8%** |
+| **Source & Citation Diversity** | **91.7%** direct exchange domains (`577` total) | **72.8%** exchange domains + **27.2%** aggregators, regulators & Web3 (`858` total) |
+| **Category Leakage Direction** | Upward spillover to global giants (**Binance 12.8%**) | Lateral spillover to DeFi & wallets (**Uniswap, Ledger, Hyperliquid**) |
+| **Mid-Tier Visibility Cliff** | Domain fragmentation (`tabdeal.org`/`tabdeal.ir`); **6 active exchanges at 0.0%** | High-volume platforms (**KuCoin 5.0%, Bitget 3.3%, MEXC 3.3%, BingX 0.0%**) remain nearly invisible |
+
 ---
 
 > **Sponsored by [Inten Digital Marketing Agency](https://inten.asia) (آژانس دیجیتال مارکتینگ اینتن):** This benchmark is published free and open-source to advance AI visibility transparency in Iran's fintech and digital asset ecosystem. For a custom GEO audit of your exchange across ChatGPT, Gemini, Perplexity, Claude, and Grok, visit [inten.asia](https://inten.asia) or [molavi.pro](https://molavi.pro).
