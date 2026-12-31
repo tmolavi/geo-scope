@@ -1,0 +1,146 @@
+{
+  "benchmark_id": "global-crypto-exchanges-ai-visibility-2026.1",
+  "sponsor": {
+    "fa": "آژانس دیجیتال مارکتینگ اینتن",
+    "en": "Inten Digital Marketing Agency",
+    "url": "https://inten.asia/en"
+  },
+  "entities": [
+    {
+      "id": "binance",
+      "name": "Binance",
+      "canonical_domain": "binance.com",
+      "segment": "Global Tier-1 Exchange",
+      "aliases": ["binance", "binance.com", "binance.us"]
+    },
+    {
+      "id": "coinbase",
+      "name": "Coinbase",
+      "canonical_domain": "coinbase.com",
+      "segment": "US Regulated Tier-1 Exchange",
+      "aliases": ["coinbase", "coinbase.com", "coinbase advanced", "coinbase prime"]
+    },
+    {
+      "id": "kraken",
+      "name": "Kraken",
+      "canonical_domain": "kraken.com",
+      "segment": "Security & Regulated Tier-1 Exchange",
+      "aliases": ["kraken", "kraken.com", "kraken pro"]
+    },
+    {
+      "id": "okx",
+      "name": "OKX",
+      "canonical_domain": "okx.com",
+      "segment": "Global Tier-1 & Web3 Exchange",
+      "aliases": ["okx", "okx.com", "okex"]
+    },
+    {
+      "id": "bybit",
+      "name": "Bybit",
+      "canonical_domain": "bybit.com",
+      "segment": "Global Derivatives & Spot Exchange",
+      "aliases": ["bybit", "bybit.com"]
+    },
+    {
+      "id": "kucoin",
+      "name": "KuCoin",
+      "canonical_domain": "kucoin.com",
+      "segment": "Global Altcoin Exchange",
+      "aliases": ["kucoin", "kucoin.com"]
+    },
+    {
+      "id": "bitget",
+      "name": "Bitget",
+      "canonical_domain": "bitget.com",
+      "segment": "Derivatives & Copy-Trading Exchange",
+      "aliases": ["bitget", "bitget.com"]
+    },
+    {
+      "id": "gate_io",
+      "name": "Gate.io",
+      "canonical_domain": "gate.io",
+      "segment": "Altcoin & Early-Listing Exchange",
+      "aliases": ["gate.io", "gate io", "gateio"]
+    },
+    {
+      "id": "crypto_com",
+      "name": "Crypto.com",
+      "canonical_domain": "crypto.com",
+      "segment": "Retail App & Card Exchange",
+      "aliases": ["crypto.com"]
+    },
+    {
+      "id": "mexc",
+      "name": "MEXC",
+      "canonical_domain": "mexc.com",
+      "segment": "Low-Fee Altcoin & Memecoin Exchange",
+      "aliases": ["mexc", "mexc.com", "mexc global"]
+    },
+    {
+      "id": "gemini_exchange",
+      "name": "Gemini",
+      "canonical_domain": "gemini.com",
+      "segment": "US Regulated Custody Exchange",
+      "aliases": ["gemini.com", "gemini exchange", "gemini trust", "gemini active trader", "gemini"]
+    },
+    {
+      "id": "bitstamp",
+      "name": "Bitstamp",
+      "canonical_domain": "bitstamp.net",
+      "segment": "EU/UK Regulated Legacy Exchange",
+      "aliases": ["bitstamp", "bitstamp.net"]
+    },
+    {
+      "id": "bitfinex",
+      "name": "Bitfinex",
+      "canonical_domain": "bitfinex.com",
+      "segment": "Pro Liquidity & Margin Exchange",
+      "aliases": ["bitfinex", "bitfinex.com"]
+    },
+    {
+      "id": "htx",
+      "name": "HTX (Huobi)",
+      "canonical_domain": "htx.com",
+      "segment": "Global Exchange",
+      "aliases": ["htx", "htx.com", "huobi"]
+    },
+    {
+      "id": "bingx",
+      "name": "BingX",
+      "canonical_domain": "bingx.com",
+      "segment": "Social & Copy-Trading Exchange",
+      "aliases": ["bingx", "bingx.com"]
+    },
+    {
+      "id": "robinhood",
+      "name": "Robinhood Crypto",
+      "canonical_domain": "robinhood.com",
+      "segment": "US Retail Brokerage",
+      "aliases": ["robinhood", "robinhood.com"]
+    },
+    {
+      "id": "upbit",
+      "name": "Upbit",
+      "canonical_domain": "upbit.com",
+      "segment": "APAC Regional Tier-1 Exchange",
+      "aliases": ["upbit", "upbit.com"]
+    },
+    {
+      "id": "deribit",
+      "name": "Deribit",
+      "canonical_domain": "deribit.com",
+      "segment": "Institutional Crypto Options Exchange",
+      "aliases": ["deribit", "deribit.com"]
+    }
+  ],
+  "leakage_entities": [
+    {"id": "uniswap", "name": "Uniswap (DEX)", "aliases": ["uniswap", "uniswap.org"]},
+    {"id": "hyperliquid", "name": "Hyperliquid (Perp DEX)", "aliases": ["hyperliquid"]},
+    {"id": "dydx", "name": "dYdX (Perp DEX)", "aliases": ["dydx"]},
+    {"id": "pancakeswap", "name": "PancakeSwap (DEX)", "aliases": ["pancakeswap"]},
+    {"id": "etoro", "name": "eToro (Broker)", "aliases": ["etoro"]},
+    {"id": "revolut", "name": "Revolut (Fintech)", "aliases": ["revolut"]},
+    {"id": "ledger", "name": "Ledger (Hardware Wallet)", "aliases": ["ledger"]},
+    {"id": "metamask", "name": "MetaMask (Web3 Wallet)", "aliases": ["metamask"]}
+  ]
+}

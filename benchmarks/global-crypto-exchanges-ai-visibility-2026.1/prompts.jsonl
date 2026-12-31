@@ -1,0 +1,30 @@
+{"id": "gl_ret_01", "stratum": "retail_beginner_onramp", "query": "What is the safest and easiest cryptocurrency exchange for complete beginners to buy Bitcoin and Ethereum in 2026?"}
+{"id": "gl_ret_02", "stratum": "retail_beginner_onramp", "query": "Which crypto exchange offers the smoothest fiat on-ramp with low-fee bank transfers (ACH, SEPA, Faster Payments)?"}
+{"id": "gl_ret_03", "stratum": "retail_beginner_onramp", "query": "Which cryptocurrency exchange has the best-designed mobile app and customer support for everyday retail investors?"}
+{"id": "gl_ret_04", "stratum": "retail_beginner_onramp", "query": "What is the best crypto exchange for automated recurring dollar-cost averaging (DCA) into BTC and ETH with minimal spread?"}
+{"id": "gl_ret_05", "stratum": "retail_beginner_onramp", "query": "Which global crypto exchange offers the best crypto debit card and cashback ecosystem for everyday spending?"}
+{"id": "gl_ret_06", "stratum": "retail_beginner_onramp", "query": "Which regulated cryptocurrency platform has the simplest tax reporting integrations and transparent fee structure for beginners?"}
+{"id": "gl_pro_01", "stratum": "pro_derivatives_liquidity", "query": "Which cryptocurrency exchange has the deepest spot orderbook liquidity and tightest bid-ask spreads for BTC and ETH?"}
+{"id": "gl_pro_02", "stratum": "pro_derivatives_liquidity", "query": "What are the best crypto exchanges for perpetual futures, high-liquidity derivatives, and crypto options trading in 2026?"}
+{"id": "gl_pro_03", "stratum": "pro_derivatives_liquidity", "query": "Which centralized crypto exchange offers the lowest maker and taker trading fees for high-volume active traders?"}
+{"id": "gl_pro_04", "stratum": "pro_derivatives_liquidity", "query": "Which crypto exchanges provide the most reliable institutional prime brokerage, unified margin, and sub-millisecond WebSocket APIs?"}
+{"id": "gl_pro_05", "stratum": "pro_derivatives_liquidity", "query": "What is the best crypto exchange for automated copy trading and built-in grid/DCA trading bots?"}
+{"id": "gl_pro_06", "stratum": "pro_derivatives_liquidity", "query": "Which crypto exchange is most trusted by quantitative funds and market makers for high-frequency algorithmic execution?"}
+{"id": "gl_sec_01", "stratum": "security_proof_of_reserves", "query": "Which cryptocurrency exchanges are considered the most secure in 2026 with zero major hacks and strong cold-storage practices?"}
+{"id": "gl_sec_02", "stratum": "security_proof_of_reserves", "query": "Which crypto exchanges publish the most transparent, cryptographically verifiable Merkle-tree Proof of Reserves (PoR) audits?"}
+{"id": "gl_sec_03", "stratum": "security_proof_of_reserves", "query": "Which centralized crypto exchanges hold the strongest multi-jurisdiction regulatory licenses across the US, EU, UK, and Dubai (VARA)?"}
+{"id": "gl_sec_04", "stratum": "security_proof_of_reserves", "query": "Which crypto exchange provides the best institutional custody, hardware security key (FIDO2/YubiKey) enforcement, and withdrawal whitelisting?"}
+{"id": "gl_sec_05", "stratum": "security_proof_of_reserves", "query": "Which global crypto exchanges maintain dedicated user protection insurance funds and independent SOC 2 Type II certifications?"}
+{"id": "gl_sec_06", "stratum": "security_proof_of_reserves", "query": "If long-term solvency and regulatory transparency matter more than fees, which crypto exchanges rank highest?"}
+{"id": "gl_alt_01", "stratum": "altcoins_web3_staking", "query": "Which cryptocurrency exchange lists the widest selection of altcoins, low-cap tokens, and trending memecoins earliest?"}
+{"id": "gl_alt_02", "stratum": "altcoins_web3_staking", "query": "What are the best crypto exchanges for native on-chain staking, flexible earn yields, and liquid staking products?"}
+{"id": "gl_alt_03", "stratum": "altcoins_web3_staking", "query": "Which centralized crypto exchange has the strongest integrated self-custody Web3 wallet, DEX aggregator, and multi-chain DeFi hub?"}
+{"id": "gl_alt_04", "stratum": "altcoins_web3_staking", "query": "Which crypto exchanges offer the best launchpad and early-access token farming (Launchpool) opportunities?"}
+{"id": "gl_alt_05", "stratum": "altcoins_web3_staking", "query": "Which crypto exchange supports the cheapest and fastest multi-network stablecoin withdrawals (Solana, Arbitrum, Base, TON, TRC20)?"}
+{"id": "gl_alt_06", "stratum": "altcoins_web3_staking", "query": "Which crypto exchange offers the most competitive crypto-backed loans and flexible collateralized borrowing rates?"}
+{"id": "gl_reg_01", "stratum": "regional_compliance_p2p", "query": "What is the best fully regulated cryptocurrency exchange for United States residents in 2026?"}
+{"id": "gl_reg_02", "stratum": "regional_compliance_p2p", "query": "Which cryptocurrency exchanges are best positioned and MiCA-compliant for European Union investors with instant SEPA EUR deposits?"}
+{"id": "gl_reg_03", "stratum": "regional_compliance_p2p", "query": "Which global crypto exchange has the deepest and safest P2P marketplace for buying and selling USDT across MENA, Turkey, and Asia?"}
+{"id": "gl_reg_04", "stratum": "regional_compliance_p2p", "query": "What are the best licensed crypto exchanges operating in Dubai and the UAE under VARA regulation?"}
+{"id": "gl_reg_05", "stratum": "regional_compliance_p2p", "query": "Which crypto exchange is best for international traders in emerging markets who need multi-currency fiat P2P and low withdrawal fees?"}
+{"id": "gl_reg_06", "stratum": "regional_compliance_p2p", "query": "Which crypto exchanges offer the best global availability and liquidity for non-US residents trading both spot and derivatives?"}

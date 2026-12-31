@@ -1,0 +1,146 @@
+{
+  "benchmark_id": "iran-crypto-exchanges-ai-visibility-2026.1",
+  "sponsor": {
+    "fa": "آژانس دیجیتال مارکتینگ اینتن",
+    "en": "Inten Digital Marketing Agency",
+    "url": "https://inten.asia"
+  },
+  "entities": [
+    {
+      "id": "nobitex",
+      "name": "Nobitex (نوبیتکس)",
+      "canonical_domain": "nobitex.ir",
+      "segment": "Tier-1 Orderbook Exchange",
+      "aliases": ["nobitex", "نوبیتکس", "نوبيتكس", "nobitex.ir"]
+    },
+    {
+      "id": "wallex",
+      "name": "Wallex (والکس)",
+      "canonical_domain": "wallex.ir",
+      "segment": "Tier-1 Orderbook Exchange",
+      "aliases": ["wallex", "والکس", "والكس", "wallex.ir"]
+    },
+    {
+      "id": "ramzinex",
+      "name": "Ramzinex (رمزینکس)",
+      "canonical_domain": "ramzinex.com",
+      "segment": "Tier-1 Orderbook Exchange",
+      "aliases": ["ramzinex", "رمزینکس", "رمزينكس", "ramzinex.com"]
+    },
+    {
+      "id": "bitpin",
+      "name": "Bitpin (بیت‌پین)",
+      "canonical_domain": "bitpin.ir",
+      "segment": "Tier-1 Orderbook Exchange",
+      "aliases": ["bitpin", "بیت‌پین", "بیت پین", "بیتپین", "بيت‌پين", "بيت پين", "bitpin.ir"]
+    },
+    {
+      "id": "abantether",
+      "name": "AbanTether (آبان‌تتر)",
+      "canonical_domain": "abantether.com",
+      "segment": "OTC & Altcoin Exchange",
+      "aliases": ["abantether", "aban tether", "آبان‌تتر", "آبان تتر", "ابانتتر", "آبان‌تتر", "abantether.com"]
+    },
+    {
+      "id": "tabdeal",
+      "name": "Tabdeal (تبدیل)",
+      "canonical_domain": "tabdeal.org",
+      "segment": "Tier-1 Orderbook Exchange",
+      "aliases": ["tabdeal", "صرافی تبدیل", "تبدیل", "tabdeal.org"]
+    },
+    {
+      "id": "ompfinex",
+      "name": "OMPFinex (اوام‌پی‌فینکس)",
+      "canonical_domain": "ompfinex.com",
+      "segment": "Orderbook & Trading Bots",
+      "aliases": ["ompfinex", "omp finex", "اوام‌پی‌فینکس", "او ام پی فینکس", "اوام‌پی فینکس", "ompfinex.com"]
+    },
+    {
+      "id": "tetherland",
+      "name": "TetherLand (تترلند)",
+      "canonical_domain": "tetherland.com",
+      "segment": "USDT Specialist Exchange",
+      "aliases": ["tetherland", "tether land", "تترلند", "تتر لند", "tetherland.com"]
+    },
+    {
+      "id": "exir",
+      "name": "Exir (اکسیر)",
+      "canonical_domain": "exir.io",
+      "segment": "Legacy Orderbook Exchange",
+      "aliases": ["exir", "اکسیر", "اكسير", "exir.io"]
+    },
+    {
+      "id": "bit24",
+      "name": "Bit24 (بیت۲۴)",
+      "canonical_domain": "bit24.cash",
+      "segment": "OTC & Instant Exchange",
+      "aliases": ["bit24", "bit 24", "بیت۲۴", "بیت 24", "بیت۲۴", "بيت24", "bit24.cash"]
+    },
+    {
+      "id": "okex_ir",
+      "name": "OK-Ex (اوکی‌اکسچنج)",
+      "canonical_domain": "ok-ex.io",
+      "segment": "OTC & Orderbook Exchange",
+      "aliases": ["ok-ex", "okex.ir", "اوکی‌اکسچنج", "اوکی اکسچنج", "اوكي اكسچنج", "ok-ex.io"]
+    },
+    {
+      "id": "sarrafex",
+      "name": "Sarrafex (صرافکس)",
+      "canonical_domain": "sarrafex.com",
+      "segment": "Orderbook Exchange",
+      "aliases": ["sarrafex", "صرافکس", "صرافكس", "sarrafex.com"]
+    },
+    {
+      "id": "bitbarg",
+      "name": "Bitbarg (بیت‌برگ)",
+      "canonical_domain": "bitbarg.com",
+      "segment": "OTC Instant Exchange",
+      "aliases": ["bitbarg", "بیت‌برگ", "بیت برگ", "بيت برگ", "bitbarg.com"]
+    },
+    {
+      "id": "arzpaya",
+      "name": "Arzpaya (ارزپایا)",
+      "canonical_domain": "arzpaya.com",
+      "segment": "Orderbook Exchange",
+      "aliases": ["arzpaya", "ارزپایا", "ارز پایا", "arzpaya.com"]
+    },
+    {
+      "id": "excoino",
+      "name": "Excoino (اکسکوینو)",
+      "canonical_domain": "excoino.com",
+      "segment": "Exchange & Wallet",
+      "aliases": ["excoino", "اکسکوینو", "اكسكوينو", "excoino.com"]
+    },
+    {
+      "id": "pooleno",
+      "name": "Pooleno (پول‌نو)",
+      "canonical_domain": "pooleno.ir",
+      "segment": "OTC & Altcoin Exchange",
+      "aliases": ["pooleno", "پول‌نو", "پول نو", "پولنو", "pooleno.ir"]
+    },
+    {
+      "id": "exnovin",
+      "name": "Exnovin (اکس‌نوین)",
+      "canonical_domain": "exnovin.io",
+      "segment": "Orderbook Exchange",
+      "aliases": ["exnovin", "اکس‌نوین", "اکس نوین", "exnovin.io"]
+    },
+    {
+      "id": "kifpool",
+      "name": "Kifpool (کیف‌پول من)",
+      "canonical_domain": "kifpool.me",
+      "segment": "OTC & Wallet Exchange",
+      "aliases": ["kifpool", "کیف‌پول من", "کیف پول من", "kifpool.me"]
+    }
+  ],
+  "leakage_entities": [
+    {"id": "binance", "name": "Binance (بایننس)", "aliases": ["binance", "بایننس", "بايننس"]},
+    {"id": "kucoin", "name": "KuCoin (کوکوین)", "aliases": ["kucoin", "کوکوین", "كوكوين"]},
+    {"id": "bybit", "name": "Bybit (بای‌بیت)", "aliases": ["bybit", "بای‌بیت", "بای بیت"]},
+    {"id": "coinex", "name": "CoinEx (کوینکس)", "aliases": ["coinex", "کوینکس", "كوينكس"]},
+    {"id": "bingx", "name": "BingX (بینگ‌ایکس)", "aliases": ["bingx", "بینگ‌ایکس", "بینگ ایکس"]},
+    {"id": "lbank", "name": "LBank (ال‌بانک)", "aliases": ["lbank", "ال‌بانک", "ال بانک"]},
+    {"id": "toobit", "name": "Toobit (توبیت)", "aliases": ["toobit", "توبیت"]},
+    {"id": "mexc", "name": "MEXC (مکسی)", "aliases": ["mexc", "مکسی"]}
+  ]
+}
