@@ -15,6 +15,11 @@ from geo_scope.audit.citation_gaps import (
     CitationGapReport,
     analyze_citation_gaps,
 )
+from geo_scope.audit.rank_on_ai import (
+    RankOnAIItem,
+    RankOnAIReport,
+    analyze_rank_on_ai,
+)
 
 __all__ = [
     "ANSWER_CRAWLERS",
@@ -24,4 +29,7 @@ __all__ = [
     "CitationGapItem",
     "CitationGapReport",
     "analyze_citation_gaps",
+    "RankOnAIItem",
+    "RankOnAIReport",
+    "analyze_rank_on_ai",
 ]

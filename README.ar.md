@@ -219,3 +219,4 @@ geo-scope parser evaluate --golden-set benchmark/golden_sets/v1
 
 - **محلل فجوات الاستشهاد (`geo_scope.audit.citation_gaps`):** إضافة `analyze_citation_gaps()` لتصنيف إجابات الذكاء الاصطناعي إلى `owned_cited` و`mentioned_without_citation` و`competitor_only` و`no_citations` مع ترتيب النطاقات والروابط المنافسة الأكثر استشهاداً.
 - **فحص وصول روبوتات الإجابة مقابل التدريب (`geo_scope.audit.ai_crawler_access`):** إضافة `analyze_robots_crawler_access()` المتوافق مع RFC 9309 لفصل روبوتات الإجابة عن روبوتات التدريب.
+- **ترتيب العلامة في إجابات الذكاء الاصطناعي (`geo_scope.audit.rank_on_ai`):** إضافة `analyze_rank_on_ai()` لقياس الترتيب الفعلي للعلامة (`#1`، حصة Top-3، متوسط الترتيب) ورصد المنافسين المتقدمين عليك.

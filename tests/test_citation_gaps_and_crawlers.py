@@ -2,6 +2,7 @@
 
 from geo_scope.audit import (
     analyze_citation_gaps,
+    analyze_rank_on_ai,
     analyze_robots_crawler_access,
 )
 
@@ -85,3 +86,36 @@ def test_citation_gaps_prioritizes_mentioned_without_citation():
     assert round(report.citation_capture_rate, 4) == round(1 / 3, 4)
     assert report.items[0].status == "mentioned_without_citation"
     assert report.top_competing_domains[0] == {"domain": "competitor-a.ir", "citations": 2}
+
+
+def test_rank_on_ai_tracks_order_and_outranking_competitors():
+    observations = [
+        {
+            "prompt": "best open source GEO tool",
+            "provider": "chatgpt",
+            "recommended_brands": ["Profound", "GEO-Scope", "Peec AI"],
+        },
+        {
+            "prompt": "measure AI answer visibility",
+            "provider": "perplexity",
+            "response_text": "Top options include GEO-Scope, Profound, and Peec AI.",
+        },
+        {
+            "prompt": "AI citation tracker",
+            "provider": "claude",
+            "recommended_brands": ["Profound", "Peec AI"],
+        },
+    ]
+
+    report = analyze_rank_on_ai(
+        brand_aliases=["GEO-Scope"],
+        observations=observations,
+        candidate_brands=["Profound", "Peec AI"],
+    )
+
+    assert report.total_answers == 3
+    assert report.ranked_count == 2
+    assert report.top1_count == 1
+    assert report.top3_count == 2
+    assert report.average_rank == 1.5
+    assert report.top_outranking_brands[0] == {"brand": "Profound", "times_ahead": 2}

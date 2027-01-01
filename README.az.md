@@ -219,3 +219,4 @@ Bu repozitoriya [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-AP
 
 - **İstinad Boşluğu Analizatoru (`geo_scope.audit.citation_gaps`):** Süni intellekt cavablarını `owned_cited`, `mentioned_without_citation`, `competitor_only` və `no_citations` kimi təsnif edən və rəqib domenləri/URL-ləri sıralayan `analyze_citation_gaps()` əlavə edildi.
 - **AI Cavab vs. Təlim Botu Girişi (`geo_scope.audit.ai_crawler_access`):** RFC 9309 əsaslı `analyze_robots_crawler_access()` cavab botlarını təlim botlarından ayrı yoxlayır.
+- **AI Cavablarında Brend Sıralaması (`geo_scope.audit.rank_on_ai`):** AI tövsiyə sırasını (`#1`, Top-3 payı, orta sıra) və öndə olan rəqibləri hesablayan `analyze_rank_on_ai()` əlavə edildi.

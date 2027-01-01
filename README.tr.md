@@ -219,3 +219,4 @@ Bu depo [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDA
 
 - **Atıf Açığı Analizörü (`geo_scope.audit.citation_gaps`):** Yapay zeka yanıtlarını `owned_cited`, `mentioned_without_citation`, `competitor_only` ve `no_citations` olarak sınıflandıran ve en çok atıf alan rakip alan adlarını/URL'leri sıralayan `analyze_citation_gaps()` eklendi.
 - **AI Yanıt vs. Eğitim Botu Erişimi (`geo_scope.audit.ai_crawler_access`):** RFC 9309 uyumlu `analyze_robots_crawler_access()` ile yanıt botları (`OAI-SearchBot`, `ChatGPT-User`, `Claude-SearchBot`, `PerplexityBot`) eğitim botlarından (`GPTBot`, `ClaudeBot`, `Google-Extended`, `CCBot`) ayrı analiz edilir.
+- **AI Yanıtlarında Marka Sıralaması (`geo_scope.audit.rank_on_ai`):** ChatGPT, Perplexity, Gemini ve Claude yanıtlarındaki öneri sırasını (`#1`, Top-3 payı, ortalama sıra) ve önünüzdeki rakipleri ölçen `analyze_rank_on_ai()` eklendi.
