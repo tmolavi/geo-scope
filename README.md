@@ -516,3 +516,8 @@ This repository has been deployed in production on **[IVNA (Negahe Iranian News)
 ## Update Log (2026-12-24)
 
 - **AI Bot Crawl-to-Citation Funnel (`geo_scope.ai_bot_loop`):** Added `correlate_crawl_and_citations()` to link IndexNow pushes, AI search bot crawl logs (`OAI-SearchBot`, `PerplexityBot`, `Claude-SearchBot`), and observed AI answer citations.
+
+## Update Log (2027-01-01)
+
+- **Citation Gap Analyzer (`geo_scope.audit.citation_gaps`):** Added `analyze_citation_gaps()` to classify observed AI answers into `owned_cited`, `mentioned_without_citation` (highest-leverage gap where AI names the brand but cites third-party/competitor URLs), `competitor_only`, and `no_citations`, with ranked competing domains/URLs and capture rate.
+- **AI Answer vs. Training Crawler Access (`geo_scope.audit.ai_crawler_access`):** Added RFC 9309 group-aware `analyze_robots_crawler_access()` separating AI Answer/Search crawlers (`OAI-SearchBot`, `ChatGPT-User`, `Claude-SearchBot`, `Claude-User`, `PerplexityBot`, `Perplexity-User`, `Googlebot`, `Bingbot`) from AI Training crawlers (`GPTBot`, `ClaudeBot`, `Google-Extended`, `CCBot`).

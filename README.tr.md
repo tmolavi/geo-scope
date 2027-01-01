@@ -214,3 +214,8 @@ Bu depo [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDA
 ## Güncelleme Notları (24 Aralık 2026)
 
 - **AI Bot Tarama-Atıf Döngüsü (`geo_scope.ai_bot_loop`):** IndexNow gönderimlerini, AI arama botu taramalarını (`OAI-SearchBot`, `PerplexityBot`, `Claude-SearchBot`) ve gözlemlenen AI atıflarını bağlayan `correlate_crawl_and_citations()` eklendi.
+
+## Güncelleme Notları (1 Ocak 2027)
+
+- **Atıf Açığı Analizörü (`geo_scope.audit.citation_gaps`):** Yapay zeka yanıtlarını `owned_cited`, `mentioned_without_citation`, `competitor_only` ve `no_citations` olarak sınıflandıran ve en çok atıf alan rakip alan adlarını/URL'leri sıralayan `analyze_citation_gaps()` eklendi.
+- **AI Yanıt vs. Eğitim Botu Erişimi (`geo_scope.audit.ai_crawler_access`):** RFC 9309 uyumlu `analyze_robots_crawler_access()` ile yanıt botları (`OAI-SearchBot`, `ChatGPT-User`, `Claude-SearchBot`, `PerplexityBot`) eğitim botlarından (`GPTBot`, `ClaudeBot`, `Google-Extended`, `CCBot`) ayrı analiz edilir.

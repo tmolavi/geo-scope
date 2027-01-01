@@ -214,3 +214,8 @@ geo-scope parser evaluate --golden-set benchmark/golden_sets/v1
 ## سجل التحديثات (24 ديسمبر 2026)
 
 - **حلقة ربط الزحف بالاستشهاد (`geo_scope.ai_bot_loop`):** إضافة `correlate_crawl_and_citations()` لربط إشعارات IndexNow وسجلات زحف روبوتات البحث والاستشهادات الفعلية في إجابات الذكاء الاصطناعي.
+
+## سجل التحديثات (1 يناير 2027)
+
+- **محلل فجوات الاستشهاد (`geo_scope.audit.citation_gaps`):** إضافة `analyze_citation_gaps()` لتصنيف إجابات الذكاء الاصطناعي إلى `owned_cited` و`mentioned_without_citation` و`competitor_only` و`no_citations` مع ترتيب النطاقات والروابط المنافسة الأكثر استشهاداً.
+- **فحص وصول روبوتات الإجابة مقابل التدريب (`geo_scope.audit.ai_crawler_access`):** إضافة `analyze_robots_crawler_access()` المتوافق مع RFC 9309 لفصل روبوتات الإجابة عن روبوتات التدريب.

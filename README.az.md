@@ -214,3 +214,8 @@ Bu repozitoriya [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-AP
 ## Yenilənmə Qeydləri (24 Dekabr 2026)
 
 - **AI Bot Tarama-İstinad Dövrəsi (`geo_scope.ai_bot_loop`):** IndexNow göndərişlərini, AI axtarış botu taramalarını və müşahidə olunan AI istinadlarını əlaqələndirən `correlate_crawl_and_citations()` əlavə edildi.
+
+## Yenilənmə Qeydləri (1 Yanvar 2027)
+
+- **İstinad Boşluğu Analizatoru (`geo_scope.audit.citation_gaps`):** Süni intellekt cavablarını `owned_cited`, `mentioned_without_citation`, `competitor_only` və `no_citations` kimi təsnif edən və rəqib domenləri/URL-ləri sıralayan `analyze_citation_gaps()` əlavə edildi.
+- **AI Cavab vs. Təlim Botu Girişi (`geo_scope.audit.ai_crawler_access`):** RFC 9309 əsaslı `analyze_robots_crawler_access()` cavab botlarını təlim botlarından ayrı yoxlayır.
